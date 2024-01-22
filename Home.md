@@ -19,3 +19,4 @@ IDM Advanced Creative Coding Discord:
 **Software resources**:
 
 [Max/MSP](https://cycling74.com/)
+[Sassafras](https://www.sassafras.com/client-download/)
